@@ -41,10 +41,6 @@ enableInLayHints = function(param)
   vim.lsp.inlay_hint.enable(param)
 end
 
-keymap.set("n","<leader>he", "<cmd>lua enableInLayHints = true<CR>")
-keymap.set("n","<leader>hd", "<cmd>lua enableInLayHints = false<CR>")
-
-
 local severity = vim.diagnostic.severity
 
 vim.diagnostic.config({
