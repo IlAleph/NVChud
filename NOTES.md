@@ -1,4 +1,4 @@
-LSP neovim -v > 0.11.0 tutorial:
+#LSP neovim -v > 0.11.0 tutorial:
 
 -you must have the lsp configuration in the directory lsp.
 -you must name the config file the name of the lsp with lua extension. Example: ./lsp/clangd.lua
