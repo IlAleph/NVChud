@@ -4,6 +4,7 @@
 vim.keymap.set("n","<leader>wh", "<cmd>split<cr>")
 vim.keymap.set("n","<leader>wv", "<cmd>vsplit<cr>")
 vim.keymap.set("n","<leader>wd", "<cmd>close<cr>")
+vim.keymap.set("n", "<leader>ws", "<cmd>WinShift<cr>")
 
 vim.keymap.set("n", "<C-h>", "<cmd>wincmd h<cr>")
 vim.keymap.set("n", "<C-j>", "<cmd>wincmd j<cr>")

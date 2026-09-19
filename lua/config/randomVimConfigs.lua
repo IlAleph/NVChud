@@ -8,7 +8,7 @@ vim.g.rust_recommended_style = 0
 vim.opt.number = true
 --you can set it to false this option if you don't like relative numbers
 vim.opt.relativenumber = true
-vim.opt.guicursor = ""
+--vim.opt.guicursor = ""
 vim.opt.wrap = false
 vim.opt.backup = false
 vim.opt.swapfile = false
