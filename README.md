@@ -9,7 +9,6 @@ These configs are inspired by LazyVim by Folke.
 Blink.cmp takes a crap ton of time to compile so be patient
 
 ## Requirements: 
---------------------------------
 
 - Neovim >= 0.11+ (I think)
 - NerdFonts (any)
@@ -19,7 +18,6 @@ Optionals:
 - Rustup[https://rustup.rs/]
 
 ## Installing:
------------------------------------
 
 Backing up your neovim config if you want to reuse it later:
 ```
