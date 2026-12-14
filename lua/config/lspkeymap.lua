@@ -1,5 +1,5 @@
-
-local keymap = vim.keymaplocal keymap = vim.keymap -- for conciseness
+local keymap = vim.keymaplocal
+keymap = vim.keymap                                -- for conciseness
 vim.api.nvim_create_autocmd("LspAttach", {
   group = vim.api.nvim_create_augroup("UserLspConfig", {}),
   callback = function(ev)
@@ -41,15 +41,52 @@ enableInLayHints = function(param)
   vim.lsp.inlay_hint.enable(param)
 end
 
+
 local severity = vim.diagnostic.severity
 
-vim.diagnostic.config({
-  signs = {
-    text = {
+local sevSigns = {
       [severity.ERROR] = " ",
       [severity.WARN] = " ",
       [severity.HINT] = "󰠠 ",
       [severity.INFO] = " ",
-    },
+}
+
+vim.diagnostic.config({
+  signs = {
+    text = sevSigns,
   },
 })
+
+local function hide_diagnostics()
+  vim.diagnostic.config({   -- https://neovim.io/doc/user/diagnostic.html
+    virtual_text = false,
+    signs = false,
+    underline = false,
+  })
+end
+
+local function show_all_diagnostics()
+  vim.diagnostic.config({
+    virtual_text = true,
+    signs =  {
+      text = sevSigns,
+    }
+,
+    underline = true,
+  })
+end
+
+local function show_diagnostics()
+  vim.diagnostic.config({
+    signs =  {
+      text = sevSigns,
+    },
+    underline = true,
+  })
+end
+
+--Enabling or disabling lsp diagnostics
+vim.keymap.set("n", "<leader>dh", hide_diagnostics)
+vim.keymap.set("n", "<leader>dsa", show_all_diagnostics)
+vim.keymap.set("n", "<leader>dss", show_diagnostics)
+
